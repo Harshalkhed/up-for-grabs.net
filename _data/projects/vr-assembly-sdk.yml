@@ -1,0 +1,12 @@
+name: VR Assembly SDK
+desc: Open-source Unity SDK that turns CAD/FBX assemblies into guided VR assembly and disassembly training, aimed at small manufacturers.
+site: https://github.com/Harshalkhed/unity-vr-assembly-training
+tags:
+- unity
+- c#
+- vr
+- xr
+- openxr
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Harshalkhed/unity-vr-assembly-training/labels/good%20first%20issue
